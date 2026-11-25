@@ -1,7 +1,7 @@
 ---
 layout: single
 permalink: "/6HE8AV4A/"
-title: "Meta Muse"
+title: "Meta's Muse (AI agent)"
 authors: "Nat Tencic"
 date: "25 Nov 2026"
 publication: "ABC Alice Springs"
