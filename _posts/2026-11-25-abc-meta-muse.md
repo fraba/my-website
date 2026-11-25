@@ -1,6 +1,6 @@
 ---
-title: "📻  ABC @ the Meta Muse app"
-permalink: "/2026/11/25/abc-meta-muse-app/"
+title: "📻  ABC @ Meta Muse"
+permalink: "/2026/11/25/abc-meta-muse/"
 date: "2026-11-25"
 tags:
   - link

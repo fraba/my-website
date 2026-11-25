@@ -1,7 +1,7 @@
 ---
 layout: single
 permalink: "/6HE8AV4A/"
-title: "Alice Springs Drive: the Meta Muse app"
+title: "Meta Muse"
 authors: "Nat Tencic"
 date: "25 Nov 2026"
 publication: "ABC Alice Springs"
