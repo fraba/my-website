@@ -2,7 +2,7 @@
 layout: single
 permalink: "/K9FV3RLN/"
 title: "Beyond the Resource Gap: Gender, Education, and the Digital Geography of Political Recruitment"
-date: "2026-12-15"
+date: "2026-12-14"
 comments: true
 published: true
 share: true
