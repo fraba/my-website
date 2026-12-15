@@ -1,6 +1,6 @@
 ---
 permalink: "/E5BL47YZ/"
-layout: single
+layout: item
 title: "Presentation @ SICSS-Melbourne 2026: How to Use Wikibase for Mixed-Methods Research"
 presentation-title: "How to Use Wikibase for Mixed-Methods Research"
 presenters: "Francesco Bailo"

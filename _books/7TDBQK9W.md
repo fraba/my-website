@@ -1,6 +1,6 @@
 ---
 permalink: "/7TDBQK9W/"
-layout: single
+layout: item
 title: "How to use Wikibase for Mixed-Methods Research: An Interdisciplinary and Collaborative Approach"
 date: "2026-06-16"
 comments: true

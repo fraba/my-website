@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/5CQTZXZP/"
 projects: ["five-star-movement"]
 title: "Affording fragmented audiences: Multi-platform deliberation within the Five Star Movement"

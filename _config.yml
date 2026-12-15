@@ -227,7 +227,7 @@ defaults:
       path: ""
       type: research-presentations
     values:
-      layout: single
+      layout: item
       author_profile: false
       share: true
       sidebar:
@@ -267,7 +267,7 @@ defaults:
       path: ""
       type: grants
     values:
-      layout: single
+      layout: item
       author_profile: false
       share: true
       sidebar:

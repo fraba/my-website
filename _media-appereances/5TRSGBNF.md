@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/5TRSGBNF/"
 title: "‘News on Facebook is dead’: memes replace Australian media posts as Meta turns off the tap"
 authors: "Nick Evershed, Josh Taylor"

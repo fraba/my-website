@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/C9MGY8YR/"
 projects: ["five-star-movement"]
 title: "Breaking out of legacy mobilization networks: How the Internet reaches and activates the politically disengaged"

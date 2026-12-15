@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/TSCBHRGE/"
 title: "Meta wants people to use ‘AI agents’ to do daily tasks for them. Here’s why that’s a problem"
 authors: "Francesco Bailo, Rob Nicholls"

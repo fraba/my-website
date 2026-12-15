@@ -1,6 +1,6 @@
 ---
 permalink: "/KYQD9H8M/"
-layout: single
+layout: item
 title: "Standard Measures of Effect in Vietnamese Media Systems"
 date: "2026-09-09"
 comments: true

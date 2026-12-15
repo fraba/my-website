@@ -1,6 +1,7 @@
 ---
 title: "Presentation @ ICA 2024: Affording Fragmented Audiences: Multi-Platform Deliberation Within the Five Star Movement"
 permalink: "/PF89EDBG/"
+projects: ["five-star-movement"]
 excerpt: "The online ecosystems of political movements are not confined to single platforms; rather, they span multiple platforms, each offering unique affordances and organizational outcomes, as demonstrated by Italy’s Five Star Movement (M5S), where local visibility and associability on Meetup.com and the Forum predicted voting outcomes in the 2012 online primaries more effectively than the global visibility and associability provided by the Blog and Facebook.com, highlighting the impact of platform design on decentralization dynamics."
 presentation-title: "Affording Fragmented Audiences: Multi-Platform Deliberation Within the Five Star Movement"
 contributors: "Francesco Marolla (Università degli Studi di Milano), Marilù Miotto (Erasmus University Rotterdam) and Giovanni Cassani (Tilburg University)"

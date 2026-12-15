@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/UJA7K8TK/"
 title: "Creative Underspheres and democratic challenges: Exploring the implications of generative AI misuse"
 date: "2025-04-10"

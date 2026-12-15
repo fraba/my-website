@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/XUIY5EV5/"
 title: "ScioMind: Cognitively Grounded Multi-Agent Social Simulation with Anchoring-Based Belief Dynamics and Dynamic Profiles"
 authors: "Yitian Yang, Yiqun Duan, Linghan Huang, Yiqi Zhu, Francesco Bailo, Chunmeizi Su, Huaming Chen"

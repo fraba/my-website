@@ -1,6 +1,6 @@
 ---
 permalink: "/HE2S7FIY/"
-layout: single
+layout: item
 title: "Submission to the Productivity Commission: Harnessing Data and Digital Technology & Building a Skilled and Adaptable Workforce"
 date: "2025-10-21"
 comments: true

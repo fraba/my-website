@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/NEQSJY74/"
 title: "Could Donald Trump's 2024 presidential bid trigger a QAnon resurgence?"
 authors: "Stephanie Corsetti"

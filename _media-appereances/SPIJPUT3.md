@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/SPIJPUT3/"
 title: "Social media ban, un anno dopo: cos'è cambiato?"
 authors: "Jacopo Iannelli, Francesca Rizzoli"

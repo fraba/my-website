@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/FTJ6UZ34/"
 title: "Social media and political engagement in the world today"
 authors: "Francesco Bailo"

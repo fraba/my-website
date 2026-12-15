@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/CEMIFLUT/"
 projects: ["five-star-movement"]
 title: "The other side of platform politics. Law-making and online participatory democracy in the Five Star Movement"

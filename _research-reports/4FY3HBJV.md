@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: /4FY3HBJV/
 title: Digital Rights in Australia
 authors: Gerard Goggin, Ariadne Vromen, Kimberlee Weatherall, Fiona Martin, Webb Adele,

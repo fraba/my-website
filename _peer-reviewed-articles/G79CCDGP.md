@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/G79CCDGP/"
 title: "Before It's Too Late: A State Space Model for the Early Prediction of Misinformation and Disinformation Engagement"
 date: "2025-02-07"

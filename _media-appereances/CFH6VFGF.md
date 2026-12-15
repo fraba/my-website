@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/CFH6VFGF/"
 title: "Albanese Says Medicare Portal Hacked by AI Agent"
 authors: "Naveen Razik"

@@ -67,6 +67,14 @@ Each file is keyed by a short descriptive slug (not a Zotero key, e.g. `2026-sse
 
 **By default, do not name collaborators on the public site — grants included.** Do not display the `collaborators` field (or any collaborator/co-author name) in a grant's table row or body summary unless Francesco has approved it for that specific item — typically because those names are already public elsewhere (e.g. an existing "People funded by this grant" line on `2025-sseac-ignition.md`, which he has approved). Existing approved mentions stay; never add new ones without asking. The `collaborators` field may still be *stored* in front matter for internal reference, but must not be rendered by default. This applies to any new grant, and to any other collection where naming collaborators isn't already an established, approved pattern (e.g. publication `authors` are fine — that's standard citation practice — but ad hoc "with X and Y" mentions are not).
 
+### Projects (`_projects` collection) and the `item` layout
+
+Each project is `_projects/<slug>.md` (`id` = file name, `status`, `start-date`, `end-date`, `excerpt`). Items belong to a project through `projects: ["<slug>"]` in their front matter. This works for every output collection (publications, presentations, grants, media). **Tag every new item with its project.**
+
+- `_layouts/project.html` lists a project's outputs by matching `page.slug`. Don't use `page.id`: Jekyll overrides it with its own document id, so nothing would match.
+- Research-collection items use `layout: item` (`_layouts/item.html`), which wraps the theme's `single` layout and adds a "Part of the project …" notice from `projects:`. The `assets/templates/*` files already use it. Grants and presentations get it from the `_config.yml` defaults.
+- `_data/tag-descriptions.yml`: a tag with `project: <slug>` shows a "See the project …" link on the tags page (currently `M5S` → `five-star-movement`).
+
 ### Embedding video
 
 To embed a video player (not just a link) in a collection item's body, use the Minimal Mistakes theme's built-in include:

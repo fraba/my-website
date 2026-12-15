@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/E3M4JRKX/"
 title: "Armies of TikTok 'bots' target pollie pages in election influence campaign"
 authors: "Eleanor Campbell"

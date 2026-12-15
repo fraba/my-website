@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/YJHZ75D3/"
 title: "Digital platforms are now the ultimate political power brokers, with consequences for democracy"
 authors: "Francesco Bailo"

@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/BZ4F6SBK/"
 title: "Tiktok’s pullback in russia leaves more space for pro-kremlin propaganda"
 authors: "Liza Lin, Evan Gershkovich"

@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/6SDFERA7/"
 title: "\"Sapevano quello che stavano facendo\", il processo che potrebbe cambiare i social media"
 authors: "Massimiliano Gugole"

@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/4JHM84JS/"
 title: "Meta just closed a vital online research tool. It’s bad news for the fight against misinformation"
 authors: "Amelia Johns, Francesco Bailo, Marian-Andrei Rizoiu"

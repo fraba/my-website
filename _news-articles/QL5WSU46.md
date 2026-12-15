@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/QL5WSU46/"
 title: "Conspiracy theorist tactics show it’s too easy to get around Facebook’s content policies"
 authors: "Amelia Johns, Emily Booth, Francesco Bailo, Marian-Andrei Rizoiu"

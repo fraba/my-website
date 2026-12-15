@@ -1,6 +1,6 @@
 ---
 permalink: "/PZ6NTWJG/"
-layout: single
+layout: item
 title: "Presentation @ CAITG AI Winter School 2026: AI for Literature Review"
 presentation-title: "AI for Literature Review"
 presenters: "Francesco Bailo"

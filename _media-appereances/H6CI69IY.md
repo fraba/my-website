@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/H6CI69IY/"
 title: "Should celebs and influencers speak their mind on social issues?"
 authors: "Czelene Villanueva"

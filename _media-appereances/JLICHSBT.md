@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/JLICHSBT/"
 title: "One of the biggest tools for analysing Facebook is being shut down — by Facebook"
 authors: "Ariel Bogle"

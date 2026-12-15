@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/FRUGRT4R/"
 title: "Divieto di accesso ai social media a chi ha meno di 16 anni: l'opinione di adulti e minori"
 authors: "Magica Fossati, Dario Castaldo, Manuela Rispoli"

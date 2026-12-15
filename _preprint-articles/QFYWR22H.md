@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/QFYWR22H/"
 title: "Mapping violence perceptions through YouTube comments: A new approach to real-time violence monitoring"
 authors: "Ashani Amarasinghe, Sascha Nanlohy, Thomas Morgan, David Hammond, Yashdeep Singh Dahiya, Francesco Bailo"

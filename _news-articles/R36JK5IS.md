@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/R36JK5IS/"
 title: "Concerns over DeepSeek should prompt us to reconsider the data we leave behind on other platforms"
 authors: "Francesco Bailo"

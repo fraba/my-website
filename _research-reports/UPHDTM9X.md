@@ -1,6 +1,6 @@
 ---
 permalink: "/UPHDTM9X/"
-layout: single
+layout: item
 title: "Submission to the 2025 Review of the Australian Code of Practice on Disinformation and Misinformation"
 date: "2025-11-03"
 comments: true

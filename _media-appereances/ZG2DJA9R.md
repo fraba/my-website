@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/ZG2DJA9R/"
 title: "'Disgusted by my friends': Why some are leaving Facebook as it seeks to lower political tensions"
 authors: "Max Walden, Hellena Souisa"

@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/VJ2AGGVB/"
 title: "Bots Gone Wild, The Carry On Cash Grab & A Man Made Moon Mark"
 authors: "Claire Murphy"

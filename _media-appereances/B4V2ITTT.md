@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/B4V2ITTT/"
 title: "Who is the Real Rukshan?"
 authors: "Patrick O'Neil"

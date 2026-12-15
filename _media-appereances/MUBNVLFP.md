@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/MUBNVLFP/"
 title: "Digital Politics: The Tech Broligarchy w/ Dr. Francesco Bailo"
 authors: "Allison Mackey"

@@ -1,6 +1,6 @@
 ---
 permalink: "/U8LYFI5K/"
-layout: single
+layout: item
 title: "Panel presentation @ University of Sydney: Divided or United? The Psychology Behind Polarisation and the Search for Common Ground"
 presentation-title: "Divided or United? The Psychology Behind Polarisation and the Search for Common Ground"
 presenters: "Francesco Bailo, Fiona White, Micah Goldwater"

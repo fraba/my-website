@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/3YR7YZR7/"
 title: "Ignore the paradox: Russia, Ukraine, and nuclear deterrence"
 authors: "Francesco Bailo, Benjamin E Goldsmith"

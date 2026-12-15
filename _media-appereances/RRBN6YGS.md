@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/RRBN6YGS/"
 title: "US lifts restrictions on Anthropic's powerful AI models Fable and Mythos"
 authors: "John Power"

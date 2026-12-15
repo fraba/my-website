@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/SJ68JVAS/"
 title: "Relazioni tra Italia e Australia, un nuovo libro esamina il presente guardando al futuro"
 authors: "Massimiliano Gugole"

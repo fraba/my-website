@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/KWEZ6N7X/"
 title: "What do social media content bans mean for free speech?"
 authors: "Marcus Megalokonomos"

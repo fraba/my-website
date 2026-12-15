@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/IFCVIVGP/"
 title: "How can users discern the truth amid AI, fake news and social media?"
 authors: "Francesco Bailo"

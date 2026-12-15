@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/6HE8AV4A/"
 title: "Meta's Muse (AI agent)"
 authors: "Nat Tencic"

@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/ZIXIMU47/"
 projects: ["five-star-movement"]
 title: "Mapping online political talks through network analysis: A case study of the website of Italy’s Five Star Movement"

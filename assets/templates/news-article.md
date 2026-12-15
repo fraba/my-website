@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/[zotero-id]/"
 title: "[title]"
 authors: ""

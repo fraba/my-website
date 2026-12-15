@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/ICTBHBQ8/"
 title: "Everyday making through Facebook engagement: Young citizens' political interactions in Australia, the United Kingdom and the United States"
 date: "2016-03-14"

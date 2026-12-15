@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/T79GFWCT/"
 title: "No paradox here? Improving theory and testing of the nuclear stability–instability paradox with synthetic counterfactuals"
 date: "2021-11-01"

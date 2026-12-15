@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/2UX7IQXA/"
 title: "Why the US government shut down Anthropic’s latest Claude AI model"
 authors: "Francesco Bailo"

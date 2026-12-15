@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/KWN9KC86/"
 title: "\"Benvenuti, ma governiamo noi\": la gestione dell'IA in Australia"
 authors: "Carlo Oreglia"

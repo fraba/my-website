@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/WIP5WYSG/"
 title: "It's complicated: Australian media firms were breaking up with Facebook long before the infamous 2021 news blackout"
 authors: "James Meese, Edward Hurcombe, Francesco Bailo"

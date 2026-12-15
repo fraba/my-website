@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/FLLV4L7D/"
 title: "Niente più controlli sulla veridicità dei post su Facebook ed Instagram"
 authors: "Massimiliano Gugole"

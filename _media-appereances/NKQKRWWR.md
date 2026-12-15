@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/NKQKRWWR/"
 title: "'I couldn't work out what I'd done': When digital assistants go rogue"
 authors: "Nigel Gladstone"

@@ -1,6 +1,6 @@
 ---
 permalink: "/CLUDPFFL/"
-layout: single
+layout: item
 title: "Social media"
 book-title: "Elgar encyclopedia of political sociology"
 date: "2023-12-12"

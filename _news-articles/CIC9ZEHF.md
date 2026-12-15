@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/CIC9ZEHF/"
 title: "Would denuclearization make North Korea less dangerous?"
 authors: "Francesco Bailo, Benjamin E. Goldsmith"

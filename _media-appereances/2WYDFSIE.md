@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/2WYDFSIE/"
 title: "‘Fatal mistake’ in Voice campaign exposed by ad experts"
 authors: "Katina Curtis, Dan Jervis-Bardy"

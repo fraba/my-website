@@ -76,6 +76,16 @@ layout: single
 </ul>
 {% endif %}
 
+{% assign talks = site.research-presentations | where_exp: "a", "a.projects contains pid" | sort: 'date' | reverse %}
+{% if talks.size > 0 %}
+<h2 id="presentations">Presentations</h2>
+<ul>
+{% for talk in talks %}
+  <li><p><b>{{ talk.date | date: "%Y" }}</b>. {{ talk.presenters }}. <a href="{{ talk.url }}">{{ talk.presentation-title | default: talk.title }}</a>.{% if talk.meeting-name %} <i>{{ talk.meeting-name }}</i>{% if talk.place %}, {{ talk.place }}{% endif %}.{% endif %}</p></li>
+{% endfor %}
+</ul>
+{% endif %}
+
 {% assign grants = site.grants | where_exp: "g", "g.projects contains pid" | sort: 'start-date' | reverse %}
 {% if grants.size > 0 %}
 <h2 id="funding">Funding</h2>

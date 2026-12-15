@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/XWNJPC4D/"
 title: "Facebook promised to ban anti-vaxxers. But pages are still up and they've been selling t-shirts"
 authors: "James Purtill"

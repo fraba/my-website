@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/TXARPUKA/"
 title: "The electoral payoff of immigration flows for anti-immigration parties: The case of Italy’s Lega Nord"
 date: "2018-09-12"

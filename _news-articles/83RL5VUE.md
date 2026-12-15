@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/83RL5VUE/"
 title: "AI is moving fast. Climate policy provides valuable lessons for how to keep it in check"
 authors: "Milica Stilinovic, Francesco Bailo, Jonathon Hutchinson"

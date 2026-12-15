@@ -1,0 +1,17 @@
+---
+layout: single
+---
+{% comment %}
+  Collection items (publications, presentations, grants, ...): the theme's
+  `single` layout plus a "Part of the project" notice built from the item's
+  `projects:` front matter (a list of project slugs = file names in _projects/).
+{% endcomment %}
+{% if page.projects and page.projects.size > 0 %}
+<div class="notice--info project-notice">
+{% for pid in page.projects %}{% assign proj = site.projects | where: "slug", pid | first %}{% if proj %}
+<p style="margin:0"><i class="fas fa-folder-open" aria-hidden="true"></i> Part of the project <a href="{{ proj.url | relative_url }}"><b>{{ proj.title }}</b></a>{% if proj.start-date %} ({% if proj.end-date %}{{ proj.start-date | date: "%Y" }}–{{ proj.end-date | date: "%Y" }}{% else %}since {{ proj.start-date | date: "%Y" }}{% endif %}){% endif %}</p>
+{% endif %}{% endfor %}
+</div>
+{% endif %}
+
+{{ content }}

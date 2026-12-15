@@ -51,6 +51,10 @@ layout: archive
   {% assign tag_entries = entries | where_exp: "item", "item.tags contains tag" | sort: "date" | reverse %}
   <section id="{{ tag | slugify | downcase }}" class="taxonomy__section">
     <h2 class="archive__subtitle">{{ tag }}</h2>
+    {% assign tag_meta = site.data['tag-descriptions'][tag] %}
+    {% if tag_meta.project %}{% assign tag_proj = site.projects | where: "slug", tag_meta.project | first %}{% if tag_proj %}
+    <p class="notice--info"><i class="fas fa-folder-open" aria-hidden="true"></i> See the project <a href="{{ tag_proj.url | relative_url }}"><b>{{ tag_proj.title }}</b></a>.</p>
+    {% endif %}{% endif %}
     
     {% for i in (0..9) %}
       {% assign coll_name = collection_names[i] %}

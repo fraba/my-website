@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/HEQDHMX7/"
 title: "Il voto nelle città: le Europee a Milano"
 authors: "Francesco Bailo"

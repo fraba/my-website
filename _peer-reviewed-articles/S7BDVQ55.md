@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/S7BDVQ55/"
 title: "Hybrid social and news media protest events: from #MarchinMarch to #BusttheBudget in Australia"
 date: "2017-11-02"

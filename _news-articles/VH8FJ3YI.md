@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/VH8FJ3YI/"
 title: "Why Australia needs a healthier information ecosystem, not just fact-checks"
 authors: "Francesco Bailo, Rob Nicholls, Daniel Gozman"

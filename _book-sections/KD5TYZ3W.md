@@ -1,6 +1,6 @@
 ---
 permalink: "/KD5TYZ3W/"
-layout: single
+layout: item
 title: "Twenty-first century populism in Australia and Italy: A comparative analysis"
 book-title: "Italy and Australia: Redefining Bilateral Relations for the Twenty-First Century"
 date: "2023-12-10"

@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/FIN4IRXS/"
 title: "Populism and its relationship with social media"
 authors: "Benjamin Moffitt"

@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/5H8HPYEJ/"
 title: "ABC News Hour"
 authors: "Joe O'Brien"

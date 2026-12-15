@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/PK684XLE/"
 title: "Labelling, shadow bans and community resistance: Did Meta's strategy to suppress rather than remove COVID misinformation and conspiracy theory on Facebook slow the spread?"
 date: "2024-03-13"

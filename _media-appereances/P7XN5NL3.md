@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/P7XN5NL3/"
 title: "Fine del mondo o manipolazioni finanziarie? La crisi dell'Intelligenza Artificiale spiegata"
 authors: "Carlo Oreglia, Jacopo Iannelli"

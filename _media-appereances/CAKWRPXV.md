@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/CAKWRPXV/"
 title: "Tutti contro tutti: davvero la società di oggi è così divisa?"
 authors: "Massimiliano Gugole"

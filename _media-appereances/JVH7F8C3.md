@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/JVH7F8C3/"
 title: "'I need my girlfriend off TikTok': How hackers game abuse-reporting systems"
 authors: "Brian Contreras"

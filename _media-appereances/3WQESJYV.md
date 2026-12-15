@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: item
 permalink: "/3WQESJYV/"
 title: "'Pastel QAnon': The female lifestyle bloggers and influencers spreading conspiracy theories through Instagram"
 authors: "Eden Gillespie"

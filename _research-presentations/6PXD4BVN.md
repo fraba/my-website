@@ -1,6 +1,6 @@
 ---
 permalink: "/6PXD4BVN/"
-layout: single
+layout: item
 title: "Presentation @ CAITG AI Winter School 2026: What Are Researchers Actually Using AI For?"
 presentation-title: "What Are Researchers Actually Using AI For?"
 presenters: "Francesco Bailo"

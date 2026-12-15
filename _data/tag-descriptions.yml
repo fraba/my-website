@@ -2,6 +2,7 @@
 # Descriptions only for tags you want special pages for
 
 M5S:
+  project: five-star-movement
   description: "Analysis, commentary, and research on the Five Star Movement (Movimento 5 Stelle) in Italian politics."
   color: "#ffcc00"
   icon: "fas fa-star"
