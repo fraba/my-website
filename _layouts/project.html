@@ -4,7 +4,7 @@ layout: single
 
 {{ content }}
 
-{% assign pid = page.id %}
+{% assign pid = page.slug %}
 
 {% assign peer = site.peer-reviewed-articles | where_exp: "a", "a.projects contains pid" | sort: 'date' | reverse %}
 {% if peer.size > 0 %}
