@@ -1,6 +1,7 @@
 ---
 layout: single
 permalink: "/C9MGY8YR/"
+projects: ["five-star-movement"]
 title: "Breaking out of legacy mobilization networks: How the Internet reaches and activates the politically disengaged"
 date: "2025-04-10"
 comments: true
