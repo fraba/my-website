@@ -1,6 +1,7 @@
 ---
 layout: single
 permalink: "/5CQTZXZP/"
+projects: ["five-star-movement"]
 title: "Affording fragmented audiences: Multi-platform deliberation within the Five Star Movement"
 date: "2025-08-29"
 comments: true

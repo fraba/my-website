@@ -2,8 +2,9 @@
 id: five-star-movement
 title: "The Five Star Movement and digital party politics"
 permalink: /projects/five-star-movement/
-status: ongoing
+status: completed
 start-date: "2015-01-01"
+end-date: "2026-12-14"
 excerpt: "A long-running strand of research on Italy's Five Star Movement as a paradigmatic 'digital party' — online participation, intra-party democracy, and platform affordances."
 ---
 

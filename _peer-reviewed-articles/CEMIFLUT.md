@@ -1,6 +1,7 @@
 ---
 layout: single
 permalink: "/CEMIFLUT/"
+projects: ["five-star-movement"]
 title: "The other side of platform politics. Law-making and online participatory democracy in the Five Star Movement"
 date: "2024-08-06"
 comments: true
