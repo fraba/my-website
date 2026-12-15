@@ -1,6 +1,7 @@
 ---
 layout: item
 permalink: "/YNWTX3UA/"
+projects: ["youtube-api"]
 title: "Mapping violence perceptions through YouTube comments: a new approach to real-time violence monitoring"
 authors: "Ashani Amarasinghe, Sascha Nanlohy, Thomas Morgan, David Hammond, Yashdeep Dahiya, Francesco Bailo"
 date: "2026-03-27"

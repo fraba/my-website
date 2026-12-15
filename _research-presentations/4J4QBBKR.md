@@ -1,6 +1,7 @@
 ---
 title: "Presentation @ Uni Trento: Quantifying Perceptions of Violence on YouTube"
 permalink: "/4J4QBBKR/"
+projects: ["youtube-api"]
 excerpt: "This study presents an innovative approach to quantifying perceptions of violence by leveraging geolocated YouTube comments. By developing a granular, spatially and temporally resolved dataset, we aim to measure perceived violence in near real-time and examine its correlation with public events."
 presentation-title: "Quantifying Perceptions of Violence on YouTube for Near Real-Time Sensing of Vulnerable Communities and Mitigating Misinformation"
 presenters: "Francesco Bailo"
