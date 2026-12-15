@@ -7,7 +7,7 @@ amount: "≈ AUD 186,200 over 3.5 years (IPRS tuition AUD 28,560/yr + APA stipen
 start-date: "2013-05-01"
 end-date: "2016-11-30"
 collaborators: ""
-projects: []
+projects: ["five-star-movement"]
 status: success
 category: Internal
 ---
