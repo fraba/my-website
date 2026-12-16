@@ -9,7 +9,8 @@ excerpt: "How contradictory information online affects trust in institutions, in
 
 > **News (December 2026):** the project has been funded by the Australian
 > Research Council as a Discovery Project, *Understanding the impact of
-> information disorder on public trust and voting* (DP270101340), from 2027.
+> information disorder on public trust and voting* (DP270101340), from 2027. See the
+> [grant page](/grants/2027-arc-dp-information-disorder/) for the description and team.
 
 ## About this project
 
@@ -59,13 +60,6 @@ against.
 The project brings together political science, cognitive psychology and
 computer science. Findings will be shared with Australian regulators and
 industry, and through public writing.
-
-## Team
-
-- [Francesco Bailo](https://francescobailo.net) (University of Sydney), lead Chief Investigator
-- Micah Goldwater (University of Sydney), Chief Investigator
-- Marian-Andrei Rizoiu (University of Technology Sydney), Chief Investigator
-- Zachary Horne (University of Edinburgh), Partner Investigator
 
 ## Earlier work
 
