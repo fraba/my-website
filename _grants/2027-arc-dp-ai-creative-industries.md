@@ -9,7 +9,7 @@ end-date: "2029-12-31"
 collaborators: "Terry Flew (lead), Alan McKee, Jonathon Hutchinson, Chunmeizi Su (University of Sydney), Sandra Phillips (University of Melbourne), Aljosha Karim Schapals (Queensland University of Technology), David Nieborg (University of Toronto), Leesa Watego and Vernon Ah Kee (IM Social Impact Agency)"
 projects: []
 status: success
-category: Category 1
+category: External
 ---
 
 **Funder:** Australian Research Council

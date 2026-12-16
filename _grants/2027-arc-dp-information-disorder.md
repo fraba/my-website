@@ -8,7 +8,7 @@ end-date: "2029-12-31"
 collaborators: "Micah Goldwater (University of Sydney), Marian-Andrei Rizoiu (University of Technology Sydney) and Zachary Horne (University of Edinburgh)"
 projects: ["information-disorder"]
 status: success
-category: Category 1
+category: External
 ---
 
 **Funder:** Australian Research Council
